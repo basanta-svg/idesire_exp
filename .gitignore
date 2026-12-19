@@ -1,0 +1,7 @@
+# Source material the website does not load (large originals, brand files)
+assets/images/
+assets/brandguide/
+assets/brand/
+
+# Local backups
+backup-before-*/
