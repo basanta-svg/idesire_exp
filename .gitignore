@@ -5,3 +5,7 @@ assets/brand/
 
 # Local backups
 backup-before-*/
+
+# Claude Code files
+.claude/
+CLAUDE.md
